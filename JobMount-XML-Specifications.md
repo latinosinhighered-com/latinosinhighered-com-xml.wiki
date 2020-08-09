@@ -1,3 +1,8 @@
+To request XML posting permissions, please e-mail walter@latinosinhighered.com.  
+
+***
+
+
 Please note, you can only publish one job per POST request.  
 
 
