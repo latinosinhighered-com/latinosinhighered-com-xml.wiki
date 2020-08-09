@@ -1,3 +1,9 @@
+Please note, you can only publish one job per POST request.  
+
+
+***
+
+
 **POST:** http://latinoshighered.jobboardmount.com/main/post  
   
 **Header Information**  
