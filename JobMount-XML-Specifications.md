@@ -51,7 +51,7 @@ data=<?xml version="1.0" encoding="UTF-8"?>
 |--- |--- |--- |--- |--- |--- |--- |
 |post|Yes|||Root XML element|0|1|
 |employer_email|No|Email||Email Address|1|1|
-|employer_password|Yes|Password||Password|1|1|
+|employer_password|Yes|Password||Password (required if you are not using the employer-id-hash)|1|1|
 |position_title|Yes|Text||Job Title|1|1|
 |position_ref|Yes|Text||Job Ref|1|1|
 |position_industry|No|Multiselect||Category. See values in [Category.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=87) or in the other form:[Category_type2.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=87&exportType=2)|1|1|
