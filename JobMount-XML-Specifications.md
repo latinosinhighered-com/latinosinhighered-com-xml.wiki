@@ -43,12 +43,12 @@ data=<?xml version="1.0" encoding="UTF-8"?>
 |employer_password|Yes|Password||Password|1|1|
 |position_title|Yes|Text||Job Title|1|1|
 |position_ref|Yes|Text||Job Ref|1|1|
-|position_industry|No|Multiselect||Category. See values in Category.csv or in the other form:Category_type2.csv|1|1|
-|position_job_role|No|Multiselect||Job Role. See values in Job Role.csv or in the other form:Job Role_type2.csv|1|1|
-|position_job_type|No|Select||Job Type. See values in Job Type.csv or in the other form:Job Type_type2.csv|1|1|
-|position_salary|No|Select||Salary. See values in Salary.csv or in the other form:Salary_type2.csv|1|1|
+|position_industry|No|Multiselect||Category. See values in [Category.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=87) or in the other form:[Category_type2.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=87&exportType=2)|1|1|
+|position_job_role|No|Multiselect||Job Role. See values in [Job Role.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=404) or in the other form:[Job Role_type2.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=404&exportType=2)|1|1|
+|position_job_type|No|Select||Job Type. See values in [Job Type.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=28) or in the other form:[Job Type_type2.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=28&exportType=2)|1|1|
+|position_salary|No|Select||Salary. See values in [Salary.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=258) or in the other form:[Salary_type2.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=258&exportType=2)|1|1|
 |position_salary_text|No|Text||Salary and Benefits|1|1|
-|position_region|No|Multiselect||State. See values in State.csv or in the other form:State_type2.csv|1|1|
+|position_region|No|Multiselect||State. See values in [State.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=257) or in the other form:[State_type2.csv](http://latinoshighered.jobboardmount.com/main/field_values?fieldId=257&exportType=2)|1|1|
 |position_city|No|Text||City|1|1|
 |position_street_address|No|Text||Street Address|1|1|
 |position_post_code|No|Text||Post Code|1|1|
