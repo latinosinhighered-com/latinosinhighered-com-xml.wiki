@@ -27,4 +27,35 @@ data=<?xml version="1.0" encoding="UTF-8"?>
 <position_url>Sample URL</position_url>
 <position_job_description>Sample Job Description</position_job_description>
 <position_original_url>Sample Original URL</position_original_url>
-</post>
+</post>  
+
+**Table of Fields**  
+  
+|XML Tag Name|Required|Field Type|Related With|Description|Level|Count|
+|--- |--- |--- |--- |--- |--- |--- |
+|post|Yes|||Root XML element|0|1|
+|employer_email|No|Email||Email Address|1|1|
+|employer_password|Yes|Password||Password|1|1|
+|position_title|Yes|Text||Job Title|1|1|
+|position_ref|Yes|Text||Job Ref|1|1|
+|position_industry|No|Multiselect||Category. See values in Category.csv or in the other form:Category_type2.csv|1|1|
+|position_job_role|No|Multiselect||Job Role. See values in Job Role.csv or in the other form:Job Role_type2.csv|1|1|
+|position_job_type|No|Select||Job Type. See values in Job Type.csv or in the other form:Job Type_type2.csv|1|1|
+|position_salary|No|Select||Salary. See values in Salary.csv or in the other form:Salary_type2.csv|1|1|
+|position_salary_text|No|Text||Salary and Benefits|1|1|
+|position_region|No|Multiselect||State. See values in State.csv or in the other form:State_type2.csv|1|1|
+|position_city|No|Text||City|1|1|
+|position_street_address|No|Text||Street Address|1|1|
+|position_post_code|No|Text||Post Code|1|1|
+|position_contact_name|No|Text||Contact Name|1|1|
+|position_contact_phone|No|Text||Contact Phone|1|1|
+|position_fax|No|Text||Fax|1|1|
+|position_send_apply|No|Send ID "395" for "Send apply via email" or "396" for "Redirect to web page"||Send application|1|1|
+|position_email|No|Email||Email|1|1|
+|position_url|No|Url||URL|1|1|
+|position_job_description|No|Text||Job Description|1|1|
+|position_spider_site_id|No|Only for WebSpiderMount scraping service||Spider Site Id|1|1|
+|position_hashcode|No|Only for WebSpiderMount scraping service||Hashcode|1|1|
+|position_original_url|No|Text||Original URL|1|1|
+
+
