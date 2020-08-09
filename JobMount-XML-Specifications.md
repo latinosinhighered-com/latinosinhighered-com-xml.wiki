@@ -55,7 +55,7 @@ data=<?xml version="1.0" encoding="UTF-8"?>
 |position_contact_name|No|Text||Contact Name|1|1|
 |position_contact_phone|No|Text||Contact Phone|1|1|
 |position_fax|No|Text||Fax|1|1|
-|position_send_apply|No|Send ID "395" for "Send apply via email" or "396" for "Redirect to web page"||Send application|1|1|
+|position_send_apply|No|Send ID "396" for "Redirect to web page"||Send application|1|1|
 |position_email|No|Email||Email|1|1|
 |position_url|No|Url||URL|1|1|
 |position_job_description|No|Text||Job Description|1|1|
