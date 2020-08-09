@@ -1,4 +1,4 @@
-To request XML posting permissions, please e-mail walter@latinosinhighered.com.  
+To request XML posting permissions or job scraping, please e-mail milton@latinosinhighered.com.  
 
 ***
 
