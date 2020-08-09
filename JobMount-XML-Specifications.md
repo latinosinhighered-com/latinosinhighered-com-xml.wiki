@@ -1,5 +1,9 @@
 **POST:** http://latinoshighered.jobboardmount.com/main/post  
+  
+**Header Information**
 **Content-Type:** application/x-www-form-urlencoded  
+**User-Agent:** Mozilla/5.0 (X11; Linu6 (KHTML, like Gecko) Chrome/80.0.3987.132 Safari/537.36  
+**employer-id-hash:** <use hash provided for employer account>
 
 **Form Data:**  
 Ensure data is URL encoded and entities are converted.  
