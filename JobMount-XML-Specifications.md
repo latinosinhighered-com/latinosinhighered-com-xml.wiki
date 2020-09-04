@@ -8,6 +8,7 @@ Please note, you can only publish one job per POST request.
 
 ***
 
+**Use the following instructions to POST**
 
 **POST:** http://latinosinhighered.com/main/post  
   
